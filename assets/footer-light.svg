@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 74" role="img" aria-label="The Sekkay mascot walks along a row of squares and lights them up">
+<style>
+.s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.w{animation:w 14s steps(42) infinite}@keyframes w{0%{transform:translate(0px,4px)}84%,100%{transform:translate(800px,4px)}}@keyframes c0{0%,2.0%{fill:#ebe8d2}2.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c1{0%,4.0%{fill:#ebe8d2}4.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c2{0%,6.0%{fill:#ebe8d2}6.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c3{0%,8.0%{fill:#ebe8d2}8.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c4{0%,10.0%{fill:#ebe8d2}10.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c5{0%,12.0%{fill:#ebe8d2}12.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c6{0%,14.0%{fill:#ebe8d2}14.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c7{0%,16.0%{fill:#ebe8d2}16.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c8{0%,18.0%{fill:#ebe8d2}18.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c9{0%,20.0%{fill:#ebe8d2}20.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c10{0%,22.0%{fill:#ebe8d2}22.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c11{0%,24.0%{fill:#ebe8d2}24.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c12{0%,26.0%{fill:#ebe8d2}26.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c13{0%,28.0%{fill:#ebe8d2}28.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c14{0%,30.0%{fill:#ebe8d2}30.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c15{0%,32.0%{fill:#ebe8d2}32.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c16{0%,34.0%{fill:#ebe8d2}34.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c17{0%,36.0%{fill:#ebe8d2}36.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c18{0%,38.0%{fill:#ebe8d2}38.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c19{0%,40.0%{fill:#ebe8d2}40.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c20{0%,42.0%{fill:#ebe8d2}42.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c21{0%,44.0%{fill:#ebe8d2}44.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c22{0%,46.0%{fill:#ebe8d2}46.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c23{0%,48.0%{fill:#ebe8d2}48.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c24{0%,50.0%{fill:#ebe8d2}50.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c25{0%,52.0%{fill:#ebe8d2}52.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c26{0%,54.0%{fill:#ebe8d2}54.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c27{0%,56.0%{fill:#ebe8d2}56.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c28{0%,58.0%{fill:#ebe8d2}58.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c29{0%,60.0%{fill:#ebe8d2}60.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c30{0%,62.0%{fill:#ebe8d2}62.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c31{0%,64.0%{fill:#ebe8d2}64.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c32{0%,66.0%{fill:#ebe8d2}66.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c33{0%,68.0%{fill:#ebe8d2}68.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c34{0%,70.0%{fill:#ebe8d2}70.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c35{0%,72.0%{fill:#ebe8d2}72.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c36{0%,74.0%{fill:#ebe8d2}74.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c37{0%,76.0%{fill:#ebe8d2}76.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c38{0%,78.0%{fill:#ebe8d2}78.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c39{0%,80.0%{fill:#ebe8d2}80.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c40{0%,82.0%{fill:#ebe8d2}82.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}@keyframes c41{0%,84.0%{fill:#ebe8d2}84.1%,95%{fill:#a89600}100%{fill:#ebe8d2}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c0 14s linear infinite"/>
+<rect x="21.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c1 14s linear infinite"/>
+<rect x="41.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c2 14s linear infinite"/>
+<rect x="61.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c3 14s linear infinite"/>
+<rect x="81.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c4 14s linear infinite"/>
+<rect x="101.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c5 14s linear infinite"/>
+<rect x="121.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c6 14s linear infinite"/>
+<rect x="141.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c7 14s linear infinite"/>
+<rect x="161.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c8 14s linear infinite"/>
+<rect x="181.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c9 14s linear infinite"/>
+<rect x="201.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c10 14s linear infinite"/>
+<rect x="221.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c11 14s linear infinite"/>
+<rect x="241.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c12 14s linear infinite"/>
+<rect x="261.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c13 14s linear infinite"/>
+<rect x="281.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c14 14s linear infinite"/>
+<rect x="301.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c15 14s linear infinite"/>
+<rect x="321.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c16 14s linear infinite"/>
+<rect x="341.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c17 14s linear infinite"/>
+<rect x="361.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c18 14s linear infinite"/>
+<rect x="381.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c19 14s linear infinite"/>
+<rect x="401.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c20 14s linear infinite"/>
+<rect x="421.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c21 14s linear infinite"/>
+<rect x="441.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c22 14s linear infinite"/>
+<rect x="461.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c23 14s linear infinite"/>
+<rect x="481.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c24 14s linear infinite"/>
+<rect x="501.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c25 14s linear infinite"/>
+<rect x="521.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c26 14s linear infinite"/>
+<rect x="541.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c27 14s linear infinite"/>
+<rect x="561.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c28 14s linear infinite"/>
+<rect x="581.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c29 14s linear infinite"/>
+<rect x="601.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c30 14s linear infinite"/>
+<rect x="621.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c31 14s linear infinite"/>
+<rect x="641.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c32 14s linear infinite"/>
+<rect x="661.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c33 14s linear infinite"/>
+<rect x="681.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c34 14s linear infinite"/>
+<rect x="701.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c35 14s linear infinite"/>
+<rect x="721.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c36 14s linear infinite"/>
+<rect x="741.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c37 14s linear infinite"/>
+<rect x="761.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c38 14s linear infinite"/>
+<rect x="781.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c39 14s linear infinite"/>
+<rect x="801.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c40 14s linear infinite"/>
+<rect x="821.5" y="52" width="17" height="17" rx="2.72" fill="#a89600" style="animation:c41 14s linear infinite"/>
+<g class="w" transform="translate(800 4)"><rect x="0" y="0" width="7" height="7" rx="1.2" fill="#a89600" /><rect x="0" y="8" width="7" height="7" rx="1.2" fill="#a89600" /><rect x="32" y="0" width="7" height="7" rx="1.2" fill="#a89600" /><rect x="32" y="8" width="7" height="7" rx="1.2" fill="#a89600" /><rect x="16" y="24" width="7" height="7" rx="1.2" fill="#a89600" /><rect x="8" y="32" width="7" height="7" rx="1.2" fill="#a89600" /><rect x="24" y="32" width="7" height="7" rx="1.2" fill="#a89600" /></g>
+</svg>
