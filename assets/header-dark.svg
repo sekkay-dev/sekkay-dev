@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 236" role="img" aria-label="Sekkay. Web apps, desktop tools, 3D and security">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 236" role="img" aria-label="Sekkay. Red team, bug bounty and development">
 <style>
 .s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.n{animation:g 1s steps(1) backwards,w 2.4s linear 2.6s infinite}.z{animation:z 1.8s steps(1) backwards}.f{animation:f .5s ease-out backwards}@keyframes g{0%{fill:#1d242d}40%{fill:#4b5560}70%{fill:#9aa4af}}@keyframes z{0%{fill:#4b5560}35%{fill:#9aa4af}60%{fill:#4b5560}80%{fill:#1d242d}}@keyframes w{0%,20%,100%{fill:#e6edf3}5%{fill:#58a6ff}10%{fill:#39d353}15%{fill:#f85149}}@keyframes f{0%{fill:#1d242d}60%{fill:#ffffff}}
+.n{animation:g 1s steps(1) backwards,w 2.4s linear 2.6s infinite}.z{animation:z 1.8s steps(1) backwards}.f{animation:f .5s ease-out backwards}@keyframes g{0%{fill:#1d242d}40%{fill:#4b5560}70%{fill:#9aa4af}}@keyframes z{0%{fill:#4b5560}35%{fill:#9aa4af}60%{fill:#4b5560}80%{fill:#1d242d}}@keyframes w{0%,20%,100%{fill:#e6edf3}5%{fill:#f85149}10%{fill:#39d353}15%{fill:#58a6ff}}@keyframes f{0%{fill:#1d242d}60%{fill:#ffffff}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <rect x="0.5" y="0.5" width="839" height="235" rx="10" fill="#12161c" stroke="#262d36"/>
@@ -441,5 +441,5 @@
 <rect x="794.8" y="115.6" width="12.2" height="12.2" rx="1.952" fill="#1d242d" class="z" style="animation-delay:0.41s"/>
 <rect x="794.8" y="130.2" width="12.2" height="12.2" rx="1.952" fill="#1d242d" />
 <rect x="794.8" y="144.8" width="12.2" height="12.2" rx="1.952" fill="#1d242d" />
-<text class="s" x="240" y="195" font-size="23" font-weight="600" fill="#e6edf3">Web apps, desktop tools, 3D and security</text>
+<text class="s" x="240" y="195" font-size="23" font-weight="600" fill="#e6edf3">Red team, bug bounty and development</text>
 </svg>
