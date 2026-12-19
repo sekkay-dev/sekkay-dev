@@ -1,15 +1,30 @@
-<img src="assets/banner.svg" width="100%" alt="Sekkay, written in the cells of a contribution graph">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img src="assets/header-dark.svg" width="100%" alt="Sekkay. Web apps, desktop tools, 3D and security">
+</picture>
 
-### Salam, I'm Sekkay 👋
+### What I build
 
-This profile is just getting started. My first public projects will show up here.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg">
+  <img src="assets/projects-dark.svg" width="100%" alt="Live virtual try-on for clothing stores (React, TypeScript, Three.js); Windows app to manage an iPhone over USB (Python, PySide6); Real estate website with search and admin (React, TypeScript, Firebase); 3D presentation with slides and sound (React, Three.js, GSAP)">
+</picture>
 
-<!--
-Zid hadchi mli tkoun wajed (7eyed had l-commentaire):
+### What I use
 
-### Projects
-- [smiya-dyal-repo](https://github.com/abdo18-gif/smiya-dyal-repo): chno kaydir, f jomla we7da
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-dark.svg" width="100%" alt="TypeScript, React, Python, Node.js, Tailwind, Three.js, Firebase, Vite">
+</picture>
 
-### Contact
-[Instagram](https://instagram.com/...) · [LinkedIn](https://linkedin.com/in/...)
--->
+### What I hunt with
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/security-light.svg">
+  <img src="assets/security-dark.svg" width="100%" alt="Web security and bug bounty: Subfinder (find subdomains), Amass (map the surface), httpx (probe live hosts), Nmap (scan ports), ffuf (fuzz paths), Nuclei (run templates), Burp Suite (intercept traffic), sqlmap (test SQL injection)">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer-dark.svg" width="100%" alt="">
+</picture>
